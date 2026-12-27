@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.driveflow.controller.ReturnController"
+      spacing="10" prefWidth="450">
+    <padding><Insets topRightBottomLeft="12"/></padding>
+    <Label fx:id="contractLabel"/>
+    <Label text="Return mileage"/>
+    <TextField fx:id="mileageField"/>
+    <Label text="Damage description (leave empty if none)"/>
+    <TextArea fx:id="damageArea" prefRowCount="3"/>
+    <Label text="Repair cost"/>
+    <TextField fx:id="repairField" text="0"/>
+    <Label text="Charge to customer"/>
+    <TextField fx:id="chargeField" text="0"/>
+    <Button text="Confirm return" onAction="#confirm"/>
+</VBox>

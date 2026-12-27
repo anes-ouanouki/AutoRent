@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.driveflow.controller.CalendarController"
+      spacing="10" prefWidth="900">
+    <padding><Insets topRightBottomLeft="12"/></padding>
+    <HBox spacing="8">
+        <Button text="&lt;" onAction="#previous"/>
+        <Label fx:id="monthLabel"/>
+        <Button text="&gt;" onAction="#next"/>
+    </HBox>
+    <ScrollPane prefHeight="600">
+        <GridPane fx:id="grid" hgap="4" vgap="4"/>
+    </ScrollPane>
+</VBox>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.driveflow.controller.PickupController"
+      spacing="10" prefWidth="450">
+    <padding><Insets topRightBottomLeft="12"/></padding>
+    <Label fx:id="reservationLabel"/>
+    <Label text="Driving license"/>
+    <ComboBox fx:id="licenseBox" maxWidth="Infinity"/>
+    <Label text="Pickup mileage"/>
+    <TextField fx:id="mileageField"/>
+    <Button text="Confirm pickup" onAction="#confirm"/>
+</VBox>

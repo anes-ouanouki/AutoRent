@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.driveflow.controller.AvailabilityController"
+      spacing="10" prefWidth="900">
+    <padding><Insets topRightBottomLeft="12"/></padding>
+    <HBox spacing="8">
+        <Label text="From"/>
+        <DatePicker fx:id="startDate"/>
+        <TextField fx:id="startTime" text="09:00" prefWidth="70"/>
+        <Label text="To"/>
+        <DatePicker fx:id="endDate"/>
+        <TextField fx:id="endTime" text="09:00" prefWidth="70"/>
+        <Button text="Search" onAction="#search"/>
+    </HBox>
+    <TableView fx:id="table" VBox.vgrow="ALWAYS"/>
+</VBox>
