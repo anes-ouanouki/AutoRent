@@ -1,0 +1,34 @@
+# Java
+*.class
+target/
+build/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+db.properties
+application-local.properties
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Database backups
+*.dump
+*.backup
+
+# Temporary files
+*.tmp
