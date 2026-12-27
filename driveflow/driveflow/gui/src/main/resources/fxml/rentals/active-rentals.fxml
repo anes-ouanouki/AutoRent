@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.driveflow.controller.ActiveRentalsController"
+      spacing="10" prefWidth="900">
+    <padding><Insets topRightBottomLeft="12"/></padding>
+    <TableView fx:id="table" VBox.vgrow="ALWAYS"/>
+    <HBox spacing="8">
+        <Button text="Refresh" onAction="#refresh"/>
+        <Button text="Contract details" onAction="#details"/>
+        <Button text="Return vehicle" onAction="#returnVehicle"/>
+    </HBox>
+</VBox>

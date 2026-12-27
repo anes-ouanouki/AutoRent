@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.driveflow.controller.PricingController"
+      spacing="10" prefWidth="900">
+    <padding><Insets topRightBottomLeft="12"/></padding>
+    <GridPane hgap="30" vgap="8">
+        <Label text="Booked days" GridPane.rowIndex="0"/>
+        <Label fx:id="baseLabel" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Extra mileage" GridPane.rowIndex="1"/>
+        <Label fx:id="extraKmLabel" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <Label text="Late penalty" GridPane.rowIndex="2"/>
+        <Label fx:id="lateLabel" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        <Label text="Damages" GridPane.rowIndex="3"/>
+        <Label fx:id="damageLabel" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+        <Label text="Total" GridPane.rowIndex="4"/>
+        <Label fx:id="totalLabel" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+        <Label text="Paid" GridPane.rowIndex="5"/>
+        <Label fx:id="paidLabel" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+        <Label text="Remaining" GridPane.rowIndex="6"/>
+        <Label fx:id="balanceLabel" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+    </GridPane>
+    <Button text="Record payment" onAction="#payment"/>
+</VBox>

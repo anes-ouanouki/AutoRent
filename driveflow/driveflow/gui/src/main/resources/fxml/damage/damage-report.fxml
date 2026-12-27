@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.driveflow.controller.DamageController"
+      spacing="10" prefWidth="900">
+    <padding><Insets topRightBottomLeft="12"/></padding>
+    <Label fx:id="contractLabel"/>
+    <TableView fx:id="table" VBox.vgrow="ALWAYS"/>
+    <Label text="Description"/>
+    <TextArea fx:id="descriptionArea" prefRowCount="3"/>
+    <Label text="Repair cost"/>
+    <TextField fx:id="repairField" text="0"/>
+    <Label text="Charge to customer"/>
+    <TextField fx:id="chargeField" text="0"/>
+    <Button text="Save damage" onAction="#save"/>
+</VBox>

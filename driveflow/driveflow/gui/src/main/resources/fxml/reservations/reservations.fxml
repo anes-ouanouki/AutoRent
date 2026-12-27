@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.driveflow.controller.ReservationsController"
+      spacing="10" prefWidth="900">
+    <padding><Insets topRightBottomLeft="12"/></padding>
+    <HBox spacing="8">
+        <TextField fx:id="searchField" promptText="Customer or plate"/>
+        <Label text="From"/>
+        <DatePicker fx:id="fromDate"/>
+        <Label text="To"/>
+        <DatePicker fx:id="toDate"/>
+        <Button text="Search" onAction="#refresh"/>
+    </HBox>
+    <TableView fx:id="table" VBox.vgrow="ALWAYS"/>
+    <HBox spacing="8">
+        <Button text="New" onAction="#create"/>
+        <Button text="Edit / reschedule" onAction="#edit"/>
+        <Button text="Cancel reservation" onAction="#cancel"/>
+        <Button text="Pickup" onAction="#pickup"/>
+        <Button text="Calendar" onAction="#calendar"/>
+        <Button text="Availability" onAction="#availability"/>
+    </HBox>
+</VBox>

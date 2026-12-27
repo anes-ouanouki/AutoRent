@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.driveflow.controller.ReservationFormController"
+      spacing="10" prefWidth="450">
+    <padding><Insets topRightBottomLeft="12"/></padding>
+    <Label text="Customer"/>
+    <ComboBox fx:id="customerBox" maxWidth="Infinity"/>
+    <Label text="Vehicle"/>
+    <ComboBox fx:id="vehicleBox" maxWidth="Infinity"/>
+    <Label text="Start"/>
+    <HBox spacing="8">
+        <DatePicker fx:id="startDate"/>
+        <TextField fx:id="startTime" text="09:00" prefWidth="70"/>
+    </HBox>
+    <Label text="End"/>
+    <HBox spacing="8">
+        <DatePicker fx:id="endDate"/>
+        <TextField fx:id="endTime" text="09:00" prefWidth="70"/>
+    </HBox>
+    <Button text="Save" onAction="#save"/>
+</VBox>
